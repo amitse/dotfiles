@@ -92,8 +92,3 @@ rg_edit() {
 }
 alias rge='rg_edit'
 {{- end }}
-
-# GitHub Copilot CLI — always enable remote control
-{{- if lookPath "copilot" }}
-alias copilot='copilot --remote'
-{{- end }}
