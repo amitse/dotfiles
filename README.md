@@ -1,16 +1,10 @@
 # Dotfiles
 
 The old dotfiles setup is retired and remains available in Git history.
-This repository now contains [amitse/skills](https://github.com/amitse/skills) as a Git submodule at `skills/`.
+This repository contains personal Copilot skills from
+[amitse/skills](https://github.com/amitse/skills), vendored under
+`.copilot/skills/` so Copilot cloud sessions can load them directly.
 
-To clone this repository with the skills included:
-
-```sh
-git clone --recurse-submodules https://github.com/amitse/dotfiles.git
-```
-
-If you already have a clone, run this after pulling the cleanup:
-
-```sh
-git submodule update --init --recursive
-```
+The skills source repository remains the source of truth. To update the
+vendored skills, copy the desired skill directories from its `skills/`
+directory into `.copilot/skills/` and commit the changes here.
